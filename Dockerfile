@@ -1,7 +1,7 @@
 # Official ARC runner image plus the tools workflows expect from GitHub's hosted
 # ubuntu-latest image, so jobs behave the same on self-hosted and hosted runners.
 # The image tag is the runner version below.
-FROM ghcr.io/actions/actions-runner:2.338.2
+FROM ghcr.io/actions/actions-runner:2.339.0
 
 # renovate: datasource=github-releases depName=docker/compose
 ARG COMPOSE_VERSION=v5.8.1
